@@ -1,18 +1,74 @@
 <!DOCTYPE html>
 <html lang="en">
-    <link rel="stylesheet" href="css/index.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Jim+Nightshade&display=swap" rel="stylesheet">
 <head>
-    <center>
-        <header>Lunr</header>
-    </center>
-    <title>Lunr</title>
+  <meta charset="UTF-8">
+  <title>LUNRR</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #0f172a, #020617);
+      color: white;
+    }
+
+    header {
+      text-align: center;
+      padding: 30px;
+      font-size: 40px;
+      font-weight: bold;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .card {
+      background: rgba(30, 41, 59, 0.7);
+      border-radius: 15px;
+      overflow: hidden;
+      text-align: center;
+      backdrop-filter: blur(10px);
+      transition: 0.25s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+    }
+
+    .card a {
+      display: block;
+      padding: 12px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+  </style>
 </head>
+
 <body>
-    <center>
-        <a id="games" href="games.html">Games</a>
-    </center>
+
+<header>🌙 LUNRR</header>
+
+<div class="grid">
+
+  <!-- GAME CARD -->
+  <div class="card">
+    <img src="https://via.placeholder.com/300x150?text=Game+1">
+    <a href="game1.html">Play Game</a>
+  </div>
+
+</div>
+
 </body>
 </html>
